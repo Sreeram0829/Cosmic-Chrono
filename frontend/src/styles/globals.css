@@ -1,0 +1,77 @@
+/* globals.css */
+
+/* Global resets */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to bottom, #0b0c2a, #1a1440); /* Cosmic dark-blue gradient */
+  color: white;
+  overflow-x: hidden;
+}
+
+/* Theme Colors */
+:root {
+  --cosmic-primary: #0a0a1a;
+  --cosmic-secondary: #1f1f3a;
+  --cosmic-accent: #7b5eff;
+  --cosmic-warning: #ffc107;
+  --text-light: #cfcfea;
+  --text-muted: #8888aa;
+  --cosmic-border: #2a2a4d;
+  --cosmic-hover: rgba(123, 94, 255, 0.2);
+}
+
+/* Links */
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Buttons */
+button {
+  cursor: pointer;
+  background: var(--cosmic-secondary);
+  color: var(--text-light);
+  border: 1px solid var(--cosmic-border);
+  border-radius: 6px;
+  padding: 0.5rem 1rem;
+  transition: background 0.3s, transform 0.2s;
+}
+
+button:hover {
+  background: var(--cosmic-accent);
+  color: white;
+  transform: translateY(-1px);
+}
+
+button.active {
+  background: var(--cosmic-accent);
+  color: white;
+}
+
+/* Containers */
+section, .dashboard-container {
+  padding: 1rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Footer */
+footer {
+  margin: 3rem 0 1rem;
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+
+footer .danger-msg {
+  color: var(--cosmic-warning);
+  margin-top: 0.5rem;
+}

@@ -1,0 +1,34 @@
+.sound-toggle {
+  padding: 0.5rem;
+  border-radius: 9999px;
+  transition: transform 0.2s, background 0.3s;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.sound-toggle:hover {
+  transform: scale(1.1);
+}
+
+.sound-toggle.enabled {
+  background-color: rgba(126, 34, 206, 0.3);
+}
+
+.sound-toggle.enabled:hover {
+  background-color: rgba(126, 34, 206, 0.5);
+}
+
+.sound-toggle.disabled {
+  background-color: rgba(55, 65, 81, 0.3);
+}
+
+.sound-toggle.disabled:hover {
+  background-color: rgba(55, 65, 81, 0.5);
+}
+
+.sound-toggle .icon {
+  font-size: 1.25rem;
+  color: white;
+}

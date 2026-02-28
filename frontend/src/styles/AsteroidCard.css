@@ -1,0 +1,88 @@
+.asteroid-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+  width: 100%;
+  z-index: 10;
+}
+
+.asteroid-card {
+  background: rgba(31, 31, 60, 0.75);
+  border: 1px solid rgba(124, 58, 237, 0.4);
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(124, 58, 237, 0.3);
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.asteroid-card:hover {
+  background: rgba(50, 30, 90, 0.85);
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 0 20px rgba(124, 58, 237, 0.5);
+}
+
+.asteroid-card.selected {
+  border-color: #c084fc;
+  box-shadow: 0 0 25px #c084fc;
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.asteroid-name {
+  font-size: 1.4rem;
+  color: #c084fc;
+  margin: 0;
+}
+
+.hazard-badge {
+  padding: 4px 10px;
+  border-radius: 9999px;
+  font-size: 0.8rem;
+  color: white;
+}
+
+.hazardous {
+  background: #ef4444;
+  box-shadow: 0 0 10px #ef4444;
+}
+
+.safe {
+  background: #10b981;
+  box-shadow: 0 0 10px #10b981;
+}
+
+.asteroid-details {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.detail-label {
+  font-weight: 500;
+  color: #b0a8ff;
+  margin-right: 6px;
+}
+
+.detail-value {
+  color: #d1d5db;
+}
+
+.card-footer {
+  font-size: 0.75rem;
+  color: #9ca3af;
+  margin-top: 1rem;
+  border-top: 1px solid rgba(124, 58, 237, 0.2);
+  padding-top: 0.5rem;
+}

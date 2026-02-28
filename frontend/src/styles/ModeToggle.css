@@ -1,0 +1,42 @@
+.mode-toggle-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  transition: all 0.3s;
+  transform: scale(1);
+  cursor: pointer;
+}
+
+.mode-toggle-btn:hover {
+  transform: scale(1.05);
+}
+
+.mode-toggle-btn.real {
+  background: rgba(21, 128, 61, 0.3);
+}
+
+.mode-toggle-btn.real:hover {
+  background: rgba(21, 128, 61, 0.5);
+}
+
+.mode-toggle-btn.danger {
+  background: rgba(185, 28, 28, 0.3);
+}
+
+.mode-toggle-btn.danger:hover {
+  background: rgba(185, 28, 28, 0.5);
+}
+
+.toggle-icon {
+  font-size: 1.25rem;
+}
+
+.real-icon {
+  color: #4ade80;
+}
+
+.danger-icon {
+  color: #f87171;
+}

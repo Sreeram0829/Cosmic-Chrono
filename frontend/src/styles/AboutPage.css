@@ -1,0 +1,95 @@
+.about-page-wrapper {
+  position: relative;
+  min-height: 100vh;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+}
+
+.about-stars-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 200%;
+  height: 200%;
+  background: url('/images/space3d.jpg') repeat;
+  background-size: cover;
+  opacity: 0.8 ;
+  filter: brightness(1.2);
+  animation: starScroll 60s linear infinite;
+  z-index: 0;
+}
+
+@keyframes starScroll {
+  0% { transform: translate(0, 0); }
+  100% { transform: translate(-50%, -50%); }
+}
+
+.about-page-container {
+  margin-top: 75px;
+  max-width: 900px;
+  width: 100%;
+  background: rgba(20, 20, 50, 0.85);
+  padding: 2rem;
+  border-radius: 12px;
+  color: #fff;
+  z-index: 1;
+  box-shadow: 0 0 25px rgba(123, 94, 255, 0.4);
+  text-align: left;
+}
+
+
+.about-title {
+  font-size: 2.8rem;
+  color: #c084fc;
+  text-align: center;
+  margin-bottom: 2rem;
+  text-shadow: 0 0 12px #7c3aed;
+}
+
+.about-description {
+  color: #d1d5db;
+  margin-bottom: 1.5rem;
+  font-size: 1.1rem;
+}
+
+.about-section {
+  background: rgba(20, 20, 50, 0.7);
+  border: 1px solid #4b3ca7;
+  border-radius: 10px;
+  padding: 1.2rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 0 15px rgba(123, 94, 255, 0.3);
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.about-section h3 {
+  color: #ddd6fe;
+  margin-bottom: 0.5rem;
+  font-size: 1.5rem;
+}
+
+.about-section p,
+.about-section ul {
+  color: #d1d5db;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.about-section ul {
+  list-style: disc;
+  padding-left: 1.5rem;
+}
+
+.about-image {
+  width: 100%;
+  max-width: 400px;
+  margin: 1rem auto;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(123, 94, 255, 0.4);
+  display: block;
+}

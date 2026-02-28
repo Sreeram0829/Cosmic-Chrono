@@ -1,0 +1,119 @@
+.landing-container {
+  height: 100vh;
+  width: 100%;
+  background: linear-gradient(to bottom, #0b0c2a, #1a1440);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  padding: 0 20px;
+}
+
+.landing-stars-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 200%;
+  height: 200%;
+  background: url('/images/stars1.jpg') repeat;
+  background-size: cover;
+  animation: starScroll 60s linear infinite;
+  z-index: 0;
+  opacity: 0.75;  /* Increased brightness by boosting opacity */
+  filter: brightness(1.3) contrast(1.1); /* Boost background visual clarity */
+}
+
+@keyframes starScroll {
+  0% {
+    transform: translate(0, 0);
+  }
+  100% {
+    transform: translate(-50%, -50%);
+  }
+}
+
+/* Darker text for better visibility */
+.main-title {
+  font-size: 3.5rem;
+  color: #e0d7ff;
+  margin-bottom: 20px;
+  z-index: 2;
+  animation: fadeInDown 1s ease forwards;
+  text-shadow: 0 0 15px #000;
+}
+
+.description {
+  color: #f3f4f6;
+  margin-bottom: 30px;
+  max-width: 600px;
+  z-index: 2;
+  font-size: 1.1rem;
+  animation: fadeIn 2s ease forwards;
+  text-shadow: 0 0 12px #000;
+}
+
+.landing-navbar {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 40px;
+  z-index: 2;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.nav-btn {
+  background-color: #312e81;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 9999px;
+  margin: 6px;
+  text-decoration: none;
+  font-weight: 500;
+  box-shadow: 0 0 12px #7c3aed;
+  transition: all 0.3s ease;
+  font-size: 1.1rem;
+}
+
+.nav-btn:hover {
+  background-color: #7c3aed;
+  transform: scale(1.1);
+}
+
+.get-started-btn {
+  background-color: #9333ea;
+  color: white;
+  padding: 14px 32px;
+  border-radius: 9999px;
+  text-decoration: none;
+  font-size: 1.1rem;
+  font-weight: 600;
+  box-shadow: 0 0 20px #9333ea;
+  transition: all 0.3s ease;
+  z-index: 2;
+  animation: fadeInUp 1.5s ease forwards;
+}
+
+.get-started-btn:hover {
+  background-color: #7c3aed;
+  transform: scale(1.1);
+  box-shadow: 0 0 25px #7c3aed;
+}
+
+@keyframes fadeInDown {
+  0% { opacity: 0; transform: translateY(-20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+@keyframes fadeInUp {
+  0% { opacity: 0; transform: translateY(20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}

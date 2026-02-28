@@ -1,0 +1,17 @@
+.react-datepicker__input-container input {
+  background: transparent;
+  color: #fff;
+  border: 1px solid #c084fc;
+  padding: 8px 12px;
+  border-radius: 8px;
+}
+
+.react-datepicker__input-container input::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.react-datepicker {
+  background: rgba(20, 20, 50, 0.85);
+  border: 1px solid #7c3aed;
+  color: #fff;
+}

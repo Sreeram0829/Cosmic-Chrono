@@ -1,0 +1,26 @@
+/* Asteroid Card Grid Layout */
+.asteroid-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+  width: 100%;
+  z-index: 10;
+}
+
+.asteroid-list h2 {
+  color: var(--cosmic-accent);
+  margin-bottom: 1rem;
+}
+
+.asteroid-list ul {
+  list-style: none;
+  padding: 0;
+}
+
+.asteroid-list li {
+  background: var(--cosmic-hover);
+  padding: 0.5rem;
+  margin-bottom: 0.5rem;
+  border-radius: 6px;
+}

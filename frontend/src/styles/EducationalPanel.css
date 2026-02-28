@@ -1,0 +1,222 @@
+.edu-panel-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(10, 10, 26, 0.8);
+  backdrop-filter: blur(5px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2000;
+  padding: 1rem;
+}
+
+.edu-panel {
+  background: linear-gradient(135deg, #1f1f3a, #0a0a1a);
+  border: 1px solid rgba(124, 58, 237, 0.5);
+  border-radius: 16px;
+  max-width: 800px;
+  width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+.edu-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem;
+  border-bottom: 1px solid rgba(124, 58, 237, 0.3);
+  position: sticky;
+  top: 0;
+  background: rgba(31, 31, 58, 0.9);
+  z-index: 1;
+}
+
+.edu-header h3 {
+  font-size: 1.5rem;
+  color: #e2e8f0;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.close-btn {
+  background: rgba(239, 68, 68, 0.2);
+  border: none;
+  color: #fca5a5;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.close-btn:hover {
+  background: rgba(239, 68, 68, 0.4);
+}
+
+.edu-content {
+  padding: 1.5rem;
+}
+
+.edu-section {
+  background: rgba(31, 31, 58, 0.5);
+  border-radius: 10px;
+  padding: 1.25rem;
+  margin-bottom: 1.5rem;
+  border: 1px solid rgba(124, 58, 237, 0.3);
+}
+
+.section-title {
+  font-size: 1.2rem;
+  color: #e2e8f0;
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.section-icon {
+  font-size: 1.4rem;
+}
+
+.section-icon.purple {
+  color: #c084fc;
+}
+
+.section-icon.blue {
+  color: #60a5fa;
+}
+
+.section-icon.green {
+  color: #6ee7b7;
+}
+
+.section-icon.red {
+  color: #fca5a5;
+}
+
+.section-content p {
+  color: #e2e8f0;
+  margin-bottom: 1rem;
+  line-height: 1.6;
+}
+
+.image-row {
+  display: flex;
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+
+.image-placeholder {
+  width: 150px;
+  height: 150px;
+  border-radius: 8px;
+  background: rgba(124, 58, 237, 0.1);
+  border: 1px dashed rgba(124, 58, 237, 0.3);
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #7c3aed;
+}
+
+.asteroid-types {
+  background: linear-gradient(135deg, rgba(124, 58, 237, 0.1), rgba(192, 132, 252, 0.1));
+}
+
+.nasa-tracking {
+  background: linear-gradient(135deg, rgba(96, 165, 250, 0.1), rgba(59, 130, 246, 0.1));
+}
+
+.orbit-diagram {
+  background: linear-gradient(135deg, rgba(110, 231, 183, 0.1), rgba(16, 185, 129, 0.1));
+}
+
+.impact-crater {
+  background: linear-gradient(135deg, rgba(252, 165, 165, 0.1), rgba(239, 68, 68, 0.1));
+}
+
+.image-row ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  flex: 1;
+}
+
+.image-row li {
+  margin-bottom: 0.75rem;
+  padding-left: 1.5rem;
+  position: relative;
+  color: #e2e8f0;
+  line-height: 1.5;
+}
+
+.image-row li:before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: #7c3aed;
+  font-size: 1.2rem;
+}
+
+.current-asteroid {
+  background: rgba(31, 31, 58, 0.7);
+  border-radius: 10px;
+  padding: 1.25rem;
+  border: 1px solid rgba(124, 58, 237, 0.3);
+  margin-top: 1rem;
+}
+
+.current-asteroid h4 {
+  font-size: 1.1rem;
+  color: #e2e8f0;
+  margin-top: 0;
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.current-asteroid ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.current-asteroid li {
+  margin-bottom: 0.5rem;
+  color: #e2e8f0;
+}
+
+.current-asteroid b {
+  color: #c084fc;
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  .edu-panel {
+    max-height: 80vh;
+  }
+  
+  .image-row {
+    flex-direction: column;
+  }
+  
+  .image-placeholder {
+    width: 100%;
+    height: 120px;
+  }
+  
+  .edu-header h3 {
+    font-size: 1.3rem;
+  }
+}
